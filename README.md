@@ -100,6 +100,22 @@ SakuraNav/
 
 ---
 
+## 开源组件 (◕‿◕)
+
+### Live2D 看板娘
+
+本项目使用了 [live2d-widget-v3](https://github.com/letere-gzj/live2d-widget-v3) 开源项目，该项目基于 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 二次开发而来。
+
+**主要特性：**
+- 支持 moc3 类型的 Live2D 模型渲染
+- 使用 Cubism SDK for Web (v5) 作为核心
+- 支持模型拖拽、表情切换、动作交互
+- 提供丰富的自定义配置选项
+
+详细使用文档请参考：[live2d-widget-v3 README](./live2d-widget-v3-main/README.md)
+
+---
+
 ## 更新日志
 
 ### v1.0.0 (＾▽＾)
